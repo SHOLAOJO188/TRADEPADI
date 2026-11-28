@@ -150,19 +150,11 @@ body {
     color: #64748B;
     line-height: 24px;
 }
-/* HOW IT WORKS */
-
-
 
 
 /* ============================================================
    CONTACT PAGE
    ============================================================ */
-
-.contact-hero,
-.hero:has(+ .contact-section) {
-    /* fallback handled by media queries below */
-}
 
 
 /* Contact hero (page-specific) */
